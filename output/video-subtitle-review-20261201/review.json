@@ -1,0 +1,293 @@
+{
+  "reviewedOn": "2026-12-01",
+  "newEntries": 13,
+  "totalLibraryEntries": 58,
+  "dateBasis": "Drive created/uploaded timestamp, not original publication date. Undated legacy entries are kept after dated entries.",
+  "reviewMethod": "Hebrew OCR of one-second frames throughout the decodable footage, plus visual frame inspection. Download byte sizes matched the public Drive listing. Eight source files decoded to less footage than their declared duration; copy covers only verified content.",
+  "entries": [
+    {
+      "id": "drive-1RDIW2-V5hoRGL27VbDDKl8XZkGvu_bMA",
+      "sourceUrl": "https://drive.google.com/file/d/1RDIW2-V5hoRGL27VbDDKl8XZkGvu_bMA/view",
+      "filename": "FB_VID_427572171856284776.mp4",
+      "addedAt": "2026-12-01T08:11:58.673Z",
+      "title": "הכנת משחה ממור הגלעד",
+      "description": "אורן ודותן מדגימים השריית ענפי מור הגלעד בשמן זית והכנת משחה משמנים ושעוות דבורים. שיחה על חומרי הגלם ועל שלבי ההכנה המסורתיים.",
+      "topic": "natural-pharmacy",
+      "declaredDurationSeconds": 98.57,
+      "reviewedFrameCount": 83,
+      "sourceNeedsChecking": true,
+      "reviewStatus": "reviewed_playable_portion_source_ends_early",
+      "evidenceSeconds": [
+        [
+          6,
+          26
+        ],
+        [
+          38,
+          81
+        ]
+      ]
+    },
+    {
+      "id": "drive-1sQL0bAVk5cVt8ubtvN1kor1wA8WZknAP",
+      "sourceUrl": "https://drive.google.com/file/d/1sQL0bAVk5cVt8ubtvN1kor1wA8WZknAP/view",
+      "filename": "FB_VID_966483731519091939.mp4",
+      "addedAt": "2026-12-01T08:11:59.047Z",
+      "title": "היכרות עם לימון אצבע",
+      "description": "עידן ממשתלת לקט מציג את לימון האצבע, שמכונה גם ״קוויאר לימוני״. מבט בעץ הקוצני ובפירות הקטנים שלו, עם שיחה על טעמם המיוחד.",
+      "topic": "growing",
+      "declaredDurationSeconds": 79.43,
+      "reviewedFrameCount": 26,
+      "sourceNeedsChecking": true,
+      "reviewStatus": "reviewed_playable_portion_source_ends_early",
+      "evidenceSeconds": [
+        [
+          1,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "drive-1rhLJQQEuCw975Gd031mo8_cAW09k8ujX",
+      "sourceUrl": "https://drive.google.com/file/d/1rhLJQQEuCw975Gd031mo8_cAW09k8ujX/view",
+      "filename": "FB_VID_1595553098429867661.mp4",
+      "addedAt": "2026-12-01T08:12:00.004Z",
+      "title": "הפקת שמן מענף ברוש שנשבר",
+      "description": "ענף ברוש שנשבר הוא נקודת הפתיחה להפקת שמן אתרי. אורן מציג את הענף ומסביר על השימוש המתוכנן בו לזיקוק.",
+      "topic": "natural-pharmacy",
+      "declaredDurationSeconds": 50.83,
+      "reviewedFrameCount": 14,
+      "sourceNeedsChecking": true,
+      "reviewStatus": "reviewed_playable_portion_source_ends_early",
+      "evidenceSeconds": [
+        [
+          0,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "drive-1betWZtHj3AZlZh3CiD-LlmFwPXFzMb5J",
+      "sourceUrl": "https://drive.google.com/file/d/1betWZtHj3AZlZh3CiD-LlmFwPXFzMb5J/view",
+      "filename": "FB_VID_1607485043208758426.mp4",
+      "addedAt": "2026-12-01T08:12:00.202Z",
+      "title": "המפגש הראשון של דותן עם מור הגלעד",
+      "description": "דותן משחזר את המפגש הראשון שלו עם מור הגלעד בגן הבוטני בעין גדי. היכרות עם הצמח דרך ריחו המיוחד ודרך סיפור אישי של מגדל.",
+      "topic": "medicinal-plants",
+      "declaredDurationSeconds": 90.43,
+      "reviewedFrameCount": 25,
+      "sourceNeedsChecking": true,
+      "reviewStatus": "reviewed_playable_portion_source_ends_early",
+      "evidenceSeconds": [
+        [
+          0,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "drive-1SU4S9_Gyj3RnNJoQUxJjv2j0jVQHre1E",
+      "sourceUrl": "https://drive.google.com/file/d/1SU4S9_Gyj3RnNJoQUxJjv2j0jVQHre1E/view",
+      "filename": "FB_VID_1654561028683694708.mp4",
+      "addedAt": "2026-12-01T08:11:57.603Z",
+      "title": "מהו שמן אתרי ואיך מפיקים אותו?",
+      "description": "אורן מסביר כיצד מפרידים את השמן הריחני מן הצמח בתהליך זיקוק. פתיחה לסדרת סרטונים על הפקת שמן מברוש ועל אופן הפעולה של המזקקה.",
+      "topic": "natural-pharmacy",
+      "declaredDurationSeconds": 63.07,
+      "reviewedFrameCount": 63,
+      "sourceNeedsChecking": false,
+      "reviewStatus": "reviewed",
+      "evidenceSeconds": [
+        [
+          0,
+          28
+        ],
+        [
+          46,
+          62
+        ]
+      ]
+    },
+    {
+      "id": "drive-1Fg2wVk4OL09MUGkg03akkwNXs9_Px883",
+      "sourceUrl": "https://drive.google.com/file/d/1Fg2wVk4OL09MUGkg03akkwNXs9_Px883/view",
+      "filename": "FB_VID_4135690841051013067.mp4",
+      "addedAt": "2026-12-01T08:11:57.052Z",
+      "title": "מור הגלעד במקרא ובמסורת",
+      "description": "אורן ודותן משוחחים על מור הגלעד, על חידוש גידולו בארץ ועל אזכוריו במקורות. דותן מסביר גם את ההבחנה שבין הצרי המקראי למיני מור אחרים.",
+      "topic": "medicinal-plants",
+      "declaredDurationSeconds": 129.83,
+      "reviewedFrameCount": 130,
+      "sourceNeedsChecking": false,
+      "reviewStatus": "reviewed",
+      "evidenceSeconds": [
+        [
+          0,
+          39
+        ],
+        [
+          41,
+          128
+        ]
+      ]
+    },
+    {
+      "id": "drive-1XdnG_dQt5TAf-xQ2rJhyzqnh5pGDo2dV",
+      "sourceUrl": "https://drive.google.com/file/d/1XdnG_dQt5TAf-xQ2rJhyzqnh5pGDo2dV/view",
+      "filename": "FB_VID_4612118722700974223.mp4",
+      "addedAt": "2026-12-01T08:11:56.634Z",
+      "title": "סיור בשדה מור הגלעד",
+      "description": "ביקור בשדות שמן דביר עם דותן, המגדל את מור הגלעד שמכונה גם האפרסמון המקראי. אורן מציג את המפגש עם הצמח החי ומשוחח על מקומו במסורת ועל הכנת שמן ומשחה ממנו.",
+      "topic": "medicinal-plants",
+      "declaredDurationSeconds": 68.17,
+      "reviewedFrameCount": 68,
+      "sourceNeedsChecking": false,
+      "reviewStatus": "reviewed",
+      "evidenceSeconds": [
+        [
+          0,
+          20
+        ],
+        [
+          39,
+          66
+        ]
+      ]
+    },
+    {
+      "id": "drive-1X6YrgfRY0U5LzMjdg_vRvJQxuICcaech",
+      "sourceUrl": "https://drive.google.com/file/d/1X6YrgfRY0U5LzMjdg_vRvJQxuICcaech/view",
+      "filename": "FB_VID_5046651063116935596.mp4",
+      "addedAt": "2026-12-01T08:11:59.660Z",
+      "title": "מה מספרת המסורת על הברוש?",
+      "description": "אורן פותח שיחה על הברוש ועל תכונותיו במסורת צמחי המרפא. הקטע עוסק בהשפעה המכווצת המיוחסת לצמח.",
+      "topic": "medicinal-plants",
+      "declaredDurationSeconds": 131.93,
+      "reviewedFrameCount": 13,
+      "sourceNeedsChecking": true,
+      "reviewStatus": "reviewed_playable_portion_source_ends_early",
+      "evidenceSeconds": [
+        [
+          1,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "drive-1bLFcidLvZd5djLwWWSFWOePeMy5Gyz6A",
+      "sourceUrl": "https://drive.google.com/file/d/1bLFcidLvZd5djLwWWSFWOePeMy5Gyz6A/view",
+      "filename": "FB_VID_7604051450418224318.mp4",
+      "addedAt": "2026-12-01T08:12:00.524Z",
+      "title": "הכנת משחה ממור הגלעד",
+      "description": "אורן ודותן מדגימים השריית ענפי מור הגלעד בשמן זית והכנת משחה משמנים ושעוות דבורים. שיחה על חומרי הגלם ועל שלבי ההכנה המסורתיים.",
+      "topic": "natural-pharmacy",
+      "declaredDurationSeconds": 98.57,
+      "reviewedFrameCount": 94,
+      "sourceNeedsChecking": true,
+      "reviewStatus": "reviewed_playable_portion_source_ends_early",
+      "evidenceSeconds": [
+        [
+          6,
+          26
+        ],
+        [
+          38,
+          93
+        ]
+      ],
+      "sameFootageAs": "drive-1RDIW2-V5hoRGL27VbDDKl8XZkGvu_bMA"
+    },
+    {
+      "id": "drive-1A1HOqHb1ad0QoqQH3aXu71PpbBYAzLYF",
+      "sourceUrl": "https://drive.google.com/file/d/1A1HOqHb1ad0QoqQH3aXu71PpbBYAzLYF/view",
+      "filename": "FB_VID_7632229229496596793.mp4",
+      "addedAt": "2026-12-01T08:11:57.243Z",
+      "title": "איך קובעים את המרקם של משחת קלנדולה?",
+      "description": "אורן ואוהד מדגימים כיצד כמות שעוות הדבורים משנה את הסמיכות של המשחה. שיחה על חימום עדין ועל הזמן המתאים להוספת שמנים אתריים.",
+      "topic": "natural-pharmacy",
+      "declaredDurationSeconds": 89.97,
+      "reviewedFrameCount": 90,
+      "sourceNeedsChecking": false,
+      "reviewStatus": "reviewed",
+      "evidenceSeconds": [
+        [
+          6,
+          48
+        ],
+        [
+          49,
+          82
+        ]
+      ]
+    },
+    {
+      "id": "drive-1JGH2EyEHVElcxBEDTDcmnobh9uA9ZLix",
+      "sourceUrl": "https://drive.google.com/file/d/1JGH2EyEHVElcxBEDTDcmnobh9uA9ZLix/view",
+      "filename": "FB_VID_8073172621626501626.mp4",
+      "addedAt": "2026-12-01T08:11:59.356Z",
+      "title": "תחזוקת מערכת לגידול ירקות במים",
+      "description": "איך מגדלים ירקות למטבח במערכת שמסחררת מים דרך השורשים? שיחה עם עידן על המשאבה, שתילה מתמשכת ובדיקות המים שמלוות את הגידול.",
+      "topic": "growing",
+      "declaredDurationSeconds": 111.83,
+      "reviewedFrameCount": 90,
+      "sourceNeedsChecking": true,
+      "reviewStatus": "reviewed_playable_portion_source_ends_early",
+      "evidenceSeconds": [
+        [
+          2,
+          24
+        ],
+        [
+          29,
+          89
+        ]
+      ]
+    },
+    {
+      "id": "drive-1NAvzGu3JHu4MeGcMRQ3ew5F6-5lw12Q1",
+      "sourceUrl": "https://drive.google.com/file/d/1NAvzGu3JHu4MeGcMRQ3ew5F6-5lw12Q1/view",
+      "filename": "FB_VID_8221208765997287018.mp4",
+      "addedAt": "2026-12-01T08:11:58.188Z",
+      "title": "גידול ירקות במים בבית ובמרפסת",
+      "description": "במשתלת לקט, עידן מציג מערכת לגידול ירקות ללא אדמה. שיחה על מים ומינרלים, חיבור לחשמל וכמות האור שצריך בבית או במרפסת.",
+      "topic": "growing",
+      "declaredDurationSeconds": 88,
+      "reviewedFrameCount": 88,
+      "sourceNeedsChecking": false,
+      "reviewStatus": "reviewed",
+      "evidenceSeconds": [
+        [
+          1,
+          35
+        ],
+        [
+          40,
+          87
+        ]
+      ]
+    },
+    {
+      "id": "drive-1_OvB8b3xgbPe-7Y0GBGbAwItUYSEwXJq",
+      "sourceUrl": "https://drive.google.com/file/d/1_OvB8b3xgbPe-7Y0GBGbAwItUYSEwXJq/view",
+      "filename": "FB_VID_8270839412783771953.mp4",
+      "addedAt": "2026-12-01T08:11:59.838Z",
+      "title": "הפעלת מזקקה להפקת שמן מברוש",
+      "description": "אורן ואוהד ממלאים את המזקקה בענפי ברוש ומחברים את חלקיה. הסבר על חימום המים, מעבר האדים והקירור שמחזיר אותם לנוזל.",
+      "topic": "natural-pharmacy",
+      "declaredDurationSeconds": 264.3,
+      "reviewedFrameCount": 124,
+      "sourceNeedsChecking": true,
+      "reviewStatus": "reviewed_playable_portion_source_ends_early",
+      "evidenceSeconds": [
+        [
+          11,
+          59
+        ],
+        [
+          60,
+          123
+        ]
+      ]
+    }
+  ]
+}

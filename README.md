@@ -33,10 +33,16 @@ any page URL for the private feedback interface.
 
 ## Temporary Drive video library
 
-The 37 shared Drive videos are listed in `js/drive-videos.js`; their thumbnails
+The 50 shared Drive videos are listed in `js/drive-videos.js`; their thumbnails
 are stored in `images/video-thumbnails/`. They appear alongside the existing
 YouTube videos, 12 at a time. Drive playback loads only when a card is opened.
 Keep the Drive files viewable by anyone with the link for public playback.
+The library sorts newest first by `addedAt`, the Drive file creation/upload time,
+not the original social-media publication date. Undated legacy entries follow
+dated entries in their existing order. New additions should include `addedAt`.
+The 13 additions reviewed on 2026-12-01 are documented in
+`output/video-subtitle-review-20261201/review.json`; eight source files decoded
+to less footage than their stated duration, so their copy covers verified parts only.
 Titles, descriptions and topics were reviewed against Hebrew subtitles throughout
 the recordings on 2026-11-22, using one-second frame samples and YouTube captions
 where available. Six byte-identical Drive uploads retain matching labels; none

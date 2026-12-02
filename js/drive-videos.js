@@ -1,185 +1,149 @@
-// Shared Drive videos; titles, descriptions and topics reviewed against on-screen subtitles on 2026-11-22.
-// Identical uploads keep identical copy. To migrate a video, set its youtubeId.
+// Shared Drive videos; copy reviewed against available on-screen subtitles.
+// addedAt records the Drive creation/upload time, not the original social-media publication date.
+// Undated legacy items retain their relative order after dated items. Set youtubeId to migrate playback.
 window.DRIVE_VIDEOS = [
   {
-    "driveId": "1ASmCWiAtmyEKnm1C5cOVx3uFFdp1ndu3",
-    "filename": "FB_VID_204362640778788798.mp4",
-    "id": "drive-1ASmCWiAtmyEKnm1C5cOVx3uFFdp1ndu3",
-    "title": "הכנת סירופ מאצטרובלים ירוקים",
+    "driveId": "1bLFcidLvZd5djLwWWSFWOePeMy5Gyz6A",
+    "filename": "FB_VID_7604051450418224318.mp4",
+    "id": "drive-1bLFcidLvZd5djLwWWSFWOePeMy5Gyz6A",
+    "title": "הכנת משחה ממור הגלעד",
     "topic": "natural-pharmacy",
-    "description": "מליקוט האצטרובלים הירוקים ועד ההשריה בסוכר, החימום והסינון. אורן ואוהד מדגימים את כל שלבי הכנת סירופ האצטרובלים המסורתי.",
+    "description": "אורן ודותן מדגימים השריית ענפי מור הגלעד בשמן זית והכנת משחה משמנים ושעוות דבורים. שיחה על חומרי הגלם ועל שלבי ההכנה המסורתיים.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1ASmCWiAtmyEKnm1C5cOVx3uFFdp1ndu3.jpg"
+    "thumbnail": "images/video-thumbnails/1bLFcidLvZd5djLwWWSFWOePeMy5Gyz6A.jpg",
+    "addedAt": "2026-12-01T08:12:00.524Z"
   },
   {
-    "driveId": "1yHtecEjZnkNa8W2K9KziqVDhxaAhn4DM",
-    "filename": "FB_VID_412742754279782921.mp4",
-    "id": "drive-1yHtecEjZnkNa8W2K9KziqVDhxaAhn4DM",
-    "title": "מסורות עממיות על סמבוק שחור",
+    "driveId": "1betWZtHj3AZlZh3CiD-LlmFwPXFzMb5J",
+    "filename": "FB_VID_1607485043208758426.mp4",
+    "id": "drive-1betWZtHj3AZlZh3CiD-LlmFwPXFzMb5J",
+    "title": "המפגש הראשון של דותן עם מור הגלעד",
     "topic": "medicinal-plants",
-    "description": "פרץ מעל־עלים מספר על מסורות עממיות שנקשרו לגבעולי הסמבוק ועל סיפור הגעתן ליודפת. שיחה על פולקלור של צמחי מרפא, לא הנחיה לטיפול בתינוקות.",
+    "description": "דותן משחזר את המפגש הראשון שלו עם מור הגלעד בגן הבוטני בעין גדי. היכרות עם הצמח דרך ריחו המיוחד ודרך סיפור אישי של מגדל.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1yHtecEjZnkNa8W2K9KziqVDhxaAhn4DM.jpg"
+    "thumbnail": "images/video-thumbnails/1betWZtHj3AZlZh3CiD-LlmFwPXFzMb5J.jpg",
+    "addedAt": "2026-12-01T08:12:00.202Z"
   },
   {
-    "driveId": "1ZoyW0of9Gg9vdKOslUmtctEXyDdcl-1K",
-    "filename": "FB_VID_438892053771131749.mp4",
-    "id": "drive-1ZoyW0of9Gg9vdKOslUmtctEXyDdcl-1K",
-    "title": "פרחי העוזרר ופירותיו",
-    "topic": "medicinal-plants",
-    "description": "אורן מציג את פריחת העוזרר ואת פירותיו, ומשוחח על הקשר של הצמח ללב במסורת ההרבליסטית. מה ההבדל בין שימוש בפרחים לשימוש בפירות?",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1ZoyW0of9Gg9vdKOslUmtctEXyDdcl-1K.jpg"
-  },
-  {
-    "driveId": "1UWgy4yOePtLnsRb7jat1vYMdIVX8iyeA",
-    "filename": "FB_VID_505362010297730097.mp4",
-    "id": "drive-1UWgy4yOePtLnsRb7jat1vYMdIVX8iyeA",
-    "title": "הליבה האכילה של הגדילן",
-    "topic": "foraging",
-    "description": "מבט בתפרחת הצעירה של הגדילן ובהתפתחות הזרעים. אורן מדגים את קילוף הסיבים וחושף את הליבה שטעמה מזכיר ארטישוק.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1UWgy4yOePtLnsRb7jat1vYMdIVX8iyeA.jpg"
-  },
-  {
-    "driveId": "141_Jtpipw3eE21yAEgyYbKdjgyVTzBf6",
-    "filename": "FB_VID_513011595724986897.mp4",
-    "id": "drive-141_Jtpipw3eE21yAEgyYbKdjgyVTzBf6",
-    "title": "היכרות עם חסת המצפן",
-    "topic": "medicinal-plants",
-    "description": "פתיחה לסדרת סרטונים על חסת המצפן, קרובת הבר של חסת הגינה. אורן מציג את הצמח ואת מקומו במסורת צמחי ההרגעה.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/141_Jtpipw3eE21yAEgyYbKdjgyVTzBf6.jpg"
-  },
-  {
-    "driveId": "1fnuMZ_BFaogoRN3R78rlArDAHjNRuRKi",
-    "filename": "FB_VID_1056137149317270235.mp4",
-    "id": "drive-1fnuMZ_BFaogoRN3R78rlArDAHjNRuRKi",
-    "title": "חסת המצפן וחלימה צלולה",
-    "topic": "medicinal-plants",
-    "description": "מהי חלימה צלולה, ואיך נקשרה לחסת המצפן במסורת ההרבליסטית? אורן משוחח על מודעות בזמן החלום ועל השימוש המסורתי בצמח בהקשר הזה.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1fnuMZ_BFaogoRN3R78rlArDAHjNRuRKi.jpg"
-  },
-  {
-    "driveId": "1e-qajmlv-7GLXXVlU1f7PGP4w5blyK-3",
-    "filename": "FB_VID_1818725097128725744.mp4",
-    "id": "drive-1e-qajmlv-7GLXXVlU1f7PGP4w5blyK-3",
-    "title": "צורות העלים של חסת המצפן",
-    "topic": "medicinal-plants",
-    "description": "אותו הצמח, מראה שונה: עלים שלמים מול עלים מפורצים, וצמחים בגבהים שונים. השוואה בשטח שממחישה את השונות בין פרטים של חסת המצפן.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1e-qajmlv-7GLXXVlU1f7PGP4w5blyK-3.jpg"
-  },
-  {
-    "driveId": "103CVBIgXGIpCzhp-W10f4nNe52iDwMMp",
-    "filename": "FB_VID_1900751576962629621.mp4",
-    "id": "drive-103CVBIgXGIpCzhp-W10f4nNe52iDwMMp",
-    "title": "קליעה לסל עם אצטרובל",
-    "topic": "foraging",
-    "description": "רגע קליל בין עצי האורן: אורן מנסה לקלוע אצטרובל ירוק לסלסלת הליקוט. סרטון קצר של ״כדורסל אצטרובל״ מהיער.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/103CVBIgXGIpCzhp-W10f4nNe52iDwMMp.jpg"
-  },
-  {
-    "driveId": "1zXTl-Tn-u19NCPMvKzLER5wVuMoxTXBe",
-    "filename": "FB_VID_1903970555385468844.mp4",
-    "id": "drive-1zXTl-Tn-u19NCPMvKzLER5wVuMoxTXBe",
-    "title": "מתחילים להבחין בין גדילן לברקן",
-    "topic": "foraging",
-    "description": "שני קוצים דומים צומחים זה לצד זה, אבל איך מתחילים להבחין ביניהם? היכרות ראשונה עם הגדילן והברקן לפני מבט מקרוב בסימני העלים.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1zXTl-Tn-u19NCPMvKzLER5wVuMoxTXBe.jpg"
-  },
-  {
-    "driveId": "1-fffGWPFvgUv0uuZjeRhjLEStbr7_Yfm",
-    "filename": "FB_VID_2877820678723480787.mp4",
-    "id": "drive-1-fffGWPFvgUv0uuZjeRhjLEStbr7_Yfm",
-    "title": "חליטת פרחי עוזרר",
+    "driveId": "1rhLJQQEuCw975Gd031mo8_cAW09k8ujX",
+    "filename": "FB_VID_1595553098429867661.mp4",
+    "id": "drive-1rhLJQQEuCw975Gd031mo8_cAW09k8ujX",
+    "title": "הפקת שמן מענף ברוש שנשבר",
     "topic": "natural-pharmacy",
-    "description": "פרחים לבנים, חליטה אדומה: אורן מציג את שינוי הצבע בכוס. הדגמה של הכנת חליטה מקצות הענפים הצעירים, הפרחים והעלים.",
+    "description": "ענף ברוש שנשבר הוא נקודת הפתיחה להפקת שמן אתרי. אורן מציג את הענף ומסביר על השימוש המתוכנן בו לזיקוק.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1-fffGWPFvgUv0uuZjeRhjLEStbr7_Yfm.jpg"
+    "thumbnail": "images/video-thumbnails/1rhLJQQEuCw975Gd031mo8_cAW09k8ujX.jpg",
+    "addedAt": "2026-12-01T08:12:00.004Z"
   },
   {
-    "driveId": "1BwL-grrf78vS_ikHhCWg_hvDXaQt7o64",
-    "filename": "FB_VID_3055030358448514909.mp4",
-    "id": "drive-1BwL-grrf78vS_ikHhCWg_hvDXaQt7o64",
-    "title": "פירות האלה הארץ־ישראלית במטבח",
-    "topic": "foraging",
-    "description": "היכרות עם פירות האלה הארץ־ישראלית ועם הטעם החמצמץ־ארומטי שלהם. אורן מסביר על ייבוש הפירות, הפרדת הציפה והשימוש בה כתבלין וגם כתוספת לקפה.",
+    "driveId": "1_OvB8b3xgbPe-7Y0GBGbAwItUYSEwXJq",
+    "filename": "FB_VID_8270839412783771953.mp4",
+    "id": "drive-1_OvB8b3xgbPe-7Y0GBGbAwItUYSEwXJq",
+    "title": "הפעלת מזקקה להפקת שמן מברוש",
+    "topic": "natural-pharmacy",
+    "description": "אורן ואוהד ממלאים את המזקקה בענפי ברוש ומחברים את חלקיה. הסבר על חימום המים, מעבר האדים והקירור שמחזיר אותם לנוזל.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1BwL-grrf78vS_ikHhCWg_hvDXaQt7o64.jpg"
+    "thumbnail": "images/video-thumbnails/1_OvB8b3xgbPe-7Y0GBGbAwItUYSEwXJq.jpg",
+    "addedAt": "2026-12-01T08:11:59.838Z"
   },
   {
-    "driveId": "1SipwpvGyzdTMnnIr0MIKctueNHh6WJcg",
-    "filename": "FB_VID_3084447315219390577.mp4",
-    "id": "drive-1SipwpvGyzdTMnnIr0MIKctueNHh6WJcg",
-    "title": "איסוף ענפי עוזרר בזמן הפריחה",
-    "topic": "foraging",
-    "description": "מבט מקרוב בענף העוזרר כדי להבדיל בין הצמיחה הישנה לצימוח הירוק של השנה. אורן מראה איזה חלק מקצות הענפים נאסף יחד עם הפרחים והעלים.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1SipwpvGyzdTMnnIr0MIKctueNHh6WJcg.jpg"
-  },
-  {
-    "driveId": "1JoMDlinBbZgtqn3wLtkUxAju6M-t2bHC",
-    "filename": "FB_VID_3089360298202334947.mp4",
-    "id": "drive-1JoMDlinBbZgtqn3wLtkUxAju6M-t2bHC",
-    "title": "הנוזל הלבן שבחסת המצפן",
+    "driveId": "1X6YrgfRY0U5LzMjdg_vRvJQxuICcaech",
+    "filename": "FB_VID_5046651063116935596.mp4",
+    "id": "drive-1X6YrgfRY0U5LzMjdg_vRvJQxuICcaech",
+    "title": "מה מספרת המסורת על הברוש?",
     "topic": "medicinal-plants",
-    "description": "מהו הנוזל הלבן שמופיע בגבעול הפצוע? אורן מדגים את המוהל של חסת המצפן בזמן הפריחה ומספר על דרך איסופו במסורת ההרבליסטית.",
+    "description": "אורן פותח שיחה על הברוש ועל תכונותיו במסורת צמחי המרפא. הקטע עוסק בהשפעה המכווצת המיוחסת לצמח.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1JoMDlinBbZgtqn3wLtkUxAju6M-t2bHC.jpg"
+    "thumbnail": "images/video-thumbnails/1X6YrgfRY0U5LzMjdg_vRvJQxuICcaech.jpg",
+    "addedAt": "2026-12-01T08:11:59.660Z"
   },
   {
-    "driveId": "1fGa_74qmgiSyAYgB4GXMr9OHTDfGiFPI",
-    "filename": "FB_VID_3157563387226360112.mp4",
-    "id": "drive-1fGa_74qmgiSyAYgB4GXMr9OHTDfGiFPI",
-    "title": "אגדות על סמבוק שחור",
+    "driveId": "1JGH2EyEHVElcxBEDTDcmnobh9uA9ZLix",
+    "filename": "FB_VID_8073172621626501626.mp4",
+    "id": "drive-1JGH2EyEHVElcxBEDTDcmnobh9uA9ZLix",
+    "title": "תחזוקת מערכת לגידול ירקות במים",
+    "topic": "growing",
+    "description": "איך מגדלים ירקות למטבח במערכת שמסחררת מים דרך השורשים? שיחה עם עידן על המשאבה, שתילה מתמשכת ובדיקות המים שמלוות את הגידול.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1JGH2EyEHVElcxBEDTDcmnobh9uA9ZLix.jpg",
+    "addedAt": "2026-12-01T08:11:59.356Z"
+  },
+  {
+    "driveId": "1sQL0bAVk5cVt8ubtvN1kor1wA8WZknAP",
+    "filename": "FB_VID_966483731519091939.mp4",
+    "id": "drive-1sQL0bAVk5cVt8ubtvN1kor1wA8WZknAP",
+    "title": "היכרות עם לימון אצבע",
+    "topic": "growing",
+    "description": "עידן ממשתלת לקט מציג את לימון האצבע, שמכונה גם ״קוויאר לימוני״. מבט בעץ הקוצני ובפירות הקטנים שלו, עם שיחה על טעמם המיוחד.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1sQL0bAVk5cVt8ubtvN1kor1wA8WZknAP.jpg",
+    "addedAt": "2026-12-01T08:11:59.047Z"
+  },
+  {
+    "driveId": "1RDIW2-V5hoRGL27VbDDKl8XZkGvu_bMA",
+    "filename": "FB_VID_427572171856284776.mp4",
+    "id": "drive-1RDIW2-V5hoRGL27VbDDKl8XZkGvu_bMA",
+    "title": "הכנת משחה ממור הגלעד",
+    "topic": "natural-pharmacy",
+    "description": "אורן ודותן מדגימים השריית ענפי מור הגלעד בשמן זית והכנת משחה משמנים ושעוות דבורים. שיחה על חומרי הגלם ועל שלבי ההכנה המסורתיים.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1RDIW2-V5hoRGL27VbDDKl8XZkGvu_bMA.jpg",
+    "addedAt": "2026-12-01T08:11:58.673Z"
+  },
+  {
+    "driveId": "1NAvzGu3JHu4MeGcMRQ3ew5F6-5lw12Q1",
+    "filename": "FB_VID_8221208765997287018.mp4",
+    "id": "drive-1NAvzGu3JHu4MeGcMRQ3ew5F6-5lw12Q1",
+    "title": "גידול ירקות במים בבית ובמרפסת",
+    "topic": "growing",
+    "description": "במשתלת לקט, עידן מציג מערכת לגידול ירקות ללא אדמה. שיחה על מים ומינרלים, חיבור לחשמל וכמות האור שצריך בבית או במרפסת.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1NAvzGu3JHu4MeGcMRQ3ew5F6-5lw12Q1.jpg",
+    "addedAt": "2026-12-01T08:11:58.188Z"
+  },
+  {
+    "driveId": "1SU4S9_Gyj3RnNJoQUxJjv2j0jVQHre1E",
+    "filename": "FB_VID_1654561028683694708.mp4",
+    "id": "drive-1SU4S9_Gyj3RnNJoQUxJjv2j0jVQHre1E",
+    "title": "מהו שמן אתרי ואיך מפיקים אותו?",
+    "topic": "natural-pharmacy",
+    "description": "אורן מסביר כיצד מפרידים את השמן הריחני מן הצמח בתהליך זיקוק. פתיחה לסדרת סרטונים על הפקת שמן מברוש ועל אופן הפעולה של המזקקה.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1SU4S9_Gyj3RnNJoQUxJjv2j0jVQHre1E.jpg",
+    "addedAt": "2026-12-01T08:11:57.603Z"
+  },
+  {
+    "driveId": "1A1HOqHb1ad0QoqQH3aXu71PpbBYAzLYF",
+    "filename": "FB_VID_7632229229496596793.mp4",
+    "id": "drive-1A1HOqHb1ad0QoqQH3aXu71PpbBYAzLYF",
+    "title": "איך קובעים את המרקם של משחת קלנדולה?",
+    "topic": "natural-pharmacy",
+    "description": "אורן ואוהד מדגימים כיצד כמות שעוות הדבורים משנה את הסמיכות של המשחה. שיחה על חימום עדין ועל הזמן המתאים להוספת שמנים אתריים.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1A1HOqHb1ad0QoqQH3aXu71PpbBYAzLYF.jpg",
+    "addedAt": "2026-12-01T08:11:57.243Z"
+  },
+  {
+    "driveId": "1Fg2wVk4OL09MUGkg03akkwNXs9_Px883",
+    "filename": "FB_VID_4135690841051013067.mp4",
+    "id": "drive-1Fg2wVk4OL09MUGkg03akkwNXs9_Px883",
+    "title": "מור הגלעד במקרא ובמסורת",
     "topic": "medicinal-plants",
-    "description": "מי גרה, לפי האגדה, בין גזעי הסמבוק? פרץ מעל־עלים מספר על המכשפה שבשיח ועל הקשר בין סיפורי אזהרה לסיפורי ריפוי בפולקלור האירופי.",
+    "description": "אורן ודותן משוחחים על מור הגלעד, על חידוש גידולו בארץ ועל אזכוריו במקורות. דותן מסביר גם את ההבחנה שבין הצרי המקראי למיני מור אחרים.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1fGa_74qmgiSyAYgB4GXMr9OHTDfGiFPI.jpg"
+    "thumbnail": "images/video-thumbnails/1Fg2wVk4OL09MUGkg03akkwNXs9_Px883.jpg",
+    "addedAt": "2026-12-01T08:11:57.052Z"
   },
   {
-    "driveId": "1YRU0Gv2SqAj0YK0KUgJcIrGUkMOIv5B9",
-    "filename": "FB_VID_3406757652081585620.mp4",
-    "id": "drive-1YRU0Gv2SqAj0YK0KUgJcIrGUkMOIv5B9",
-    "title": "ניסיון בהכנת ריבת דודאים",
-    "topic": "natural-pharmacy",
-    "description": "צמח רעיל: הסרטון מתעד ניסיון של אורן ואוהד בהכנת ריבת דודאים ואת האזהרות שנלוות אליו. זהו תיעוד בלבד, לא מתכון לביצוע ביתי.",
+    "driveId": "1XdnG_dQt5TAf-xQ2rJhyzqnh5pGDo2dV",
+    "filename": "FB_VID_4612118722700974223.mp4",
+    "id": "drive-1XdnG_dQt5TAf-xQ2rJhyzqnh5pGDo2dV",
+    "title": "סיור בשדה מור הגלעד",
+    "topic": "medicinal-plants",
+    "description": "ביקור בשדות שמן דביר עם דותן, המגדל את מור הגלעד שמכונה גם האפרסמון המקראי. אורן מציג את המפגש עם הצמח החי ומשוחח על מקומו במסורת ועל הכנת שמן ומשחה ממנו.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1YRU0Gv2SqAj0YK0KUgJcIrGUkMOIv5B9.jpg"
-  },
-  {
-    "driveId": "1HQ7_lb_zjKpapJBlBM2pLRM89Qxl_NcQ",
-    "filename": "FB_VID_3807030005607170748.mp4",
-    "id": "drive-1HQ7_lb_zjKpapJBlBM2pLRM89Qxl_NcQ",
-    "title": "השריית פרחי קלנדולה בשמן",
-    "topic": "natural-pharmacy",
-    "description": "אורן ממלא צנצנת בפרחי קלנדולה ומדגים את תחילת הכנתו של שמן תשרית. שיחה על דחיסת הפרחים, בחירת שמן הבסיס והשימוש המסורתי בקלנדולה לעור.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1HQ7_lb_zjKpapJBlBM2pLRM89Qxl_NcQ.jpg"
-  },
-  {
-    "driveId": "17us-trhIwgev3weow6PVxPb0blapMuCX",
-    "filename": "FB_VID_3842241961118860652.mp4",
-    "id": "drive-17us-trhIwgev3weow6PVxPb0blapMuCX",
-    "title": "פירות האלה הארץ־ישראלית במטבח",
-    "topic": "foraging",
-    "description": "היכרות עם פירות האלה הארץ־ישראלית ועם הטעם החמצמץ־ארומטי שלהם. אורן מסביר על ייבוש הפירות, הפרדת הציפה והשימוש בה כתבלין וגם כתוספת לקפה.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/17us-trhIwgev3weow6PVxPb0blapMuCX.jpg"
-  },
-  {
-    "driveId": "1ADsccMqmJ424q-NnQBTwnZ_aC4rXD_0O",
-    "filename": "FB_VID_4116162682078044682.mp4",
-    "id": "drive-1ADsccMqmJ424q-NnQBTwnZ_aC4rXD_0O",
-    "title": "סינון וסחיטת שמן קלנדולה",
-    "topic": "natural-pharmacy",
-    "description": "אחרי שלושה חודשי השריה, אורן מסנן וסוחט את פרחי הקלנדולה בעזרת בד ומכבש. זהו שלב הפקת השמן לקראת הכנת המשחה, לא מתכון המשחה המלא.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1ADsccMqmJ424q-NnQBTwnZ_aC4rXD_0O.jpg"
+    "thumbnail": "images/video-thumbnails/1XdnG_dQt5TAf-xQ2rJhyzqnh5pGDo2dV.jpg",
+    "addedAt": "2026-12-01T08:11:56.634Z"
   },
   {
     "driveId": "1YdiqePziS1N0rIiaRztQo4-0ZJscs6iC",
@@ -189,67 +153,8 @@ window.DRIVE_VIDEOS = [
     "topic": "medicinal-plants",
     "description": "אורן מציג את עלי הבוצין, את הכסות השעירה שלהם ואת תהליך הניקוי והייבוש. השיחה נוגעת בשימושים מסורתיים בחליטה וגם בעישון, ואינה המלצה לעשן.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1YdiqePziS1N0rIiaRztQo4-0ZJscs6iC.jpg"
-  },
-  {
-    "driveId": "164VxlWlOi3G8z7KN6j5T5D9G8qrn9Qj4",
-    "filename": "FB_VID_4488731526154834500.mp4",
-    "id": "drive-164VxlWlOi3G8z7KN6j5T5D9G8qrn9Qj4",
-    "title": "איסוף אבקנים מאורן קנרי וקפריסאי",
-    "topic": "foraging",
-    "description": "מה ההבדל בין התפרחות הזכריות של אורן קנרי ואורן קפריסאי? השוואה במטבח של גודל התפרחות, כמות האבקה ואופן האיסוף.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/164VxlWlOi3G8z7KN6j5T5D9G8qrn9Qj4.jpg"
-  },
-  {
-    "driveId": "1Nh9oh1plujJLRHCvY1mrrzd6cXtJq9Yj",
-    "filename": "FB_VID_4604225403048122256.mp4",
-    "id": "drive-1Nh9oh1plujJLRHCvY1mrrzd6cXtJq9Yj",
-    "title": "הריח והמרירות של הגעדה",
-    "topic": "medicinal-plants",
-    "description": "אורן מציג את הגעדה בשטח ומתבונן בעלים, בריח הארומטי ובמרירות האופיינית לה. היכרות עם צמח מקומי ועם מקומו במסורת ההרבליסטית.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1Nh9oh1plujJLRHCvY1mrrzd6cXtJq9Yj.jpg"
-  },
-  {
-    "driveId": "18yn4LHsmWP4Z2Thye-Drr867QHFXkm9G",
-    "filename": "FB_VID_4622536905215348274.mp4",
-    "id": "drive-18yn4LHsmWP4Z2Thye-Drr867QHFXkm9G",
-    "title": "מתי מלקטים אבקני אורן?",
-    "topic": "foraging",
-    "description": "מבט על שני עצים סמוכים כדי להבין מתי התפרחות עדיין סגורות ומתי האבקה כבר התפזרה. אורן מראה את סימני התזמון לליקוט ואת ההבדל בין שלבי הפריחה.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/18yn4LHsmWP4Z2Thye-Drr867QHFXkm9G.jpg"
-  },
-  {
-    "driveId": "1YMmkAjXDad1N_5wRS9H6CN3E6LQFaEl9",
-    "filename": "FB_VID_4703520199229529271.mp4",
-    "id": "drive-1YMmkAjXDad1N_5wRS9H6CN3E6LQFaEl9",
-    "title": "ההבדלים בין עלי הגדילן והברקן",
-    "topic": "foraging",
-    "description": "השוואה מקרוב בין דגמי הלבן על העלים של הגדילן והברקן. אורן מצביע על הקשר בין סימני העלה לעורקים כדי להמחיש את ההבדל ביניהם.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1YMmkAjXDad1N_5wRS9H6CN3E6LQFaEl9.jpg"
-  },
-  {
-    "driveId": "1RVjVB8IdLrsqUMHPf5e6ASPtwQkcOUOR",
-    "filename": "FB_VID_5442593920428261050.mp4",
-    "id": "drive-1RVjVB8IdLrsqUMHPf5e6ASPtwQkcOUOR",
-    "title": "מה קורה לסירופ אצטרובלים בחימום?",
-    "topic": "medicinal-plants",
-    "description": "מה קורה לסירופ האצטרובלים בזמן החימום? אורן מסביר על ויטמין C ועל החומרים שבאצטרובל שיוצרים את תחושת היובש בפה.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1RVjVB8IdLrsqUMHPf5e6ASPtwQkcOUOR.jpg"
-  },
-  {
-    "driveId": "1rV1Rn6Efeo6hpbOBpdTlGqZYgqZWf3Ee",
-    "filename": "FB_VID_5449192576359269408.mp4",
-    "id": "drive-1rV1Rn6Efeo6hpbOBpdTlGqZYgqZWf3Ee",
-    "title": "פירות הדודא במקרא ובמסורת",
-    "topic": "medicinal-plants",
-    "description": "מפגש עם פירות הדודא בשלבי הבשלה שונים ועם הסיפורים שנקשרו אליהם במקרא ובמסורת. הסרטון עוסק גם ברעילות הצמח ובצורך בזהירות, ואינו המלצה לאכילה או לשימוש עצמי.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1rV1Rn6Efeo6hpbOBpdTlGqZYgqZWf3Ee.jpg"
+    "thumbnail": "images/video-thumbnails/1YdiqePziS1N0rIiaRztQo4-0ZJscs6iC.jpg",
+    "addedAt": "2026-07-23T22:04:23.370Z"
   },
   {
     "driveId": "1pzWWuD4mb5rWhDZNit0onjHhW8I9bLZt",
@@ -259,17 +164,8 @@ window.DRIVE_VIDEOS = [
     "topic": "foraging",
     "description": "ליד הנחל, אורן משווה בין פירות פטל בשלבי הבשלה שונים. מבט בצבע, במגע ובקלות הניתוק מהאשכול, לצד הדגמה של גישה עדינה בין הקוצים.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1pzWWuD4mb5rWhDZNit0onjHhW8I9bLZt.jpg"
-  },
-  {
-    "driveId": "1WsOS_CIugBGonTbzb6k5gb3Vp3D_3upZ",
-    "filename": "FB_VID_5693670212853241835.mp4",
-    "id": "drive-1WsOS_CIugBGonTbzb6k5gb3Vp3D_3upZ",
-    "title": "סיור במרכז צמחי המרפא על־עלים",
-    "topic": "medicinal-plants",
-    "description": "ביקור במרכז על־עלים שבציפורי, בין צמחי מרפא, פטריות, שרפים ותבלינים. אורן ואוהד עוברים בין המדפים ומשוחחים על איכות חומרי הגלם ועל תהליך הייבוש.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1WsOS_CIugBGonTbzb6k5gb3Vp3D_3upZ.jpg"
+    "thumbnail": "images/video-thumbnails/1pzWWuD4mb5rWhDZNit0onjHhW8I9bLZt.jpg",
+    "addedAt": "2026-07-23T22:04:22.835Z"
   },
   {
     "driveId": "1xk27mEWDWBqYSRGZoUZwa0LFl-B3aY-c",
@@ -279,17 +175,96 @@ window.DRIVE_VIDEOS = [
     "topic": "natural-pharmacy",
     "description": "אחרי שלושה חודשי השריה, אורן מסנן וסוחט את פרחי הקלנדולה בעזרת בד ומכבש. זהו שלב הפקת השמן לקראת הכנת המשחה, לא מתכון המשחה המלא.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1xk27mEWDWBqYSRGZoUZwa0LFl-B3aY-c.jpg"
+    "thumbnail": "images/video-thumbnails/1xk27mEWDWBqYSRGZoUZwa0LFl-B3aY-c.jpg",
+    "addedAt": "2026-07-23T22:04:22.645Z"
   },
   {
-    "driveId": "1TRLxzI3YSJT_AFy_p70I9bNwQcqOyXnG",
-    "filename": "FB_VID_6235267393066228844.mp4",
-    "id": "drive-1TRLxzI3YSJT_AFy_p70I9bNwQcqOyXnG",
-    "title": "זיהוי מרווה משולשת והכנת חליטה",
-    "topic": "medicinal-plants",
-    "description": "למה קוראים לה מרווה משולשת? אורן מציג את מבנה העלה, משווה למרווה הרפואית ומשוחח על חליטה ועל שימושים מסורתיים בצמח.",
+    "driveId": "1BwL-grrf78vS_ikHhCWg_hvDXaQt7o64",
+    "filename": "FB_VID_3055030358448514909.mp4",
+    "id": "drive-1BwL-grrf78vS_ikHhCWg_hvDXaQt7o64",
+    "title": "פירות האלה הארץ־ישראלית במטבח",
+    "topic": "foraging",
+    "description": "היכרות עם פירות האלה הארץ־ישראלית ועם הטעם החמצמץ־ארומטי שלהם. אורן מסביר על ייבוש הפירות, הפרדת הציפה והשימוש בה כתבלין וגם כתוספת לקפה.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1TRLxzI3YSJT_AFy_p70I9bNwQcqOyXnG.jpg"
+    "thumbnail": "images/video-thumbnails/1BwL-grrf78vS_ikHhCWg_hvDXaQt7o64.jpg",
+    "addedAt": "2026-07-23T22:04:22.473Z"
+  },
+  {
+    "driveId": "1fnuMZ_BFaogoRN3R78rlArDAHjNRuRKi",
+    "filename": "FB_VID_1056137149317270235.mp4",
+    "id": "drive-1fnuMZ_BFaogoRN3R78rlArDAHjNRuRKi",
+    "title": "חסת המצפן וחלימה צלולה",
+    "topic": "medicinal-plants",
+    "description": "מהי חלימה צלולה, ואיך נקשרה לחסת המצפן במסורת ההרבליסטית? אורן משוחח על מודעות בזמן החלום ועל השימוש המסורתי בצמח בהקשר הזה.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1fnuMZ_BFaogoRN3R78rlArDAHjNRuRKi.jpg",
+    "addedAt": "2026-07-23T22:04:21.994Z"
+  },
+  {
+    "driveId": "1yHtecEjZnkNa8W2K9KziqVDhxaAhn4DM",
+    "filename": "FB_VID_412742754279782921.mp4",
+    "id": "drive-1yHtecEjZnkNa8W2K9KziqVDhxaAhn4DM",
+    "title": "מסורות עממיות על סמבוק שחור",
+    "topic": "medicinal-plants",
+    "description": "פרץ מעל־עלים מספר על מסורות עממיות שנקשרו לגבעולי הסמבוק ועל סיפור הגעתן ליודפת. שיחה על פולקלור של צמחי מרפא, לא הנחיה לטיפול בתינוקות.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1yHtecEjZnkNa8W2K9KziqVDhxaAhn4DM.jpg",
+    "addedAt": "2026-07-23T22:04:21.408Z"
+  },
+  {
+    "driveId": "1e-qajmlv-7GLXXVlU1f7PGP4w5blyK-3",
+    "filename": "FB_VID_1818725097128725744.mp4",
+    "id": "drive-1e-qajmlv-7GLXXVlU1f7PGP4w5blyK-3",
+    "title": "צורות העלים של חסת המצפן",
+    "topic": "medicinal-plants",
+    "description": "אותו הצמח, מראה שונה: עלים שלמים מול עלים מפורצים, וצמחים בגבהים שונים. השוואה בשטח שממחישה את השונות בין פרטים של חסת המצפן.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1e-qajmlv-7GLXXVlU1f7PGP4w5blyK-3.jpg",
+    "addedAt": "2026-07-23T22:04:21.228Z"
+  },
+  {
+    "driveId": "1JoMDlinBbZgtqn3wLtkUxAju6M-t2bHC",
+    "filename": "FB_VID_3089360298202334947.mp4",
+    "id": "drive-1JoMDlinBbZgtqn3wLtkUxAju6M-t2bHC",
+    "title": "הנוזל הלבן שבחסת המצפן",
+    "topic": "medicinal-plants",
+    "description": "מהו הנוזל הלבן שמופיע בגבעול הפצוע? אורן מדגים את המוהל של חסת המצפן בזמן הפריחה ומספר על דרך איסופו במסורת ההרבליסטית.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1JoMDlinBbZgtqn3wLtkUxAju6M-t2bHC.jpg",
+    "addedAt": "2026-07-23T22:04:20.992Z"
+  },
+  {
+    "driveId": "141_Jtpipw3eE21yAEgyYbKdjgyVTzBf6",
+    "filename": "FB_VID_513011595724986897.mp4",
+    "id": "drive-141_Jtpipw3eE21yAEgyYbKdjgyVTzBf6",
+    "title": "היכרות עם חסת המצפן",
+    "topic": "medicinal-plants",
+    "description": "פתיחה לסדרת סרטונים על חסת המצפן, קרובת הבר של חסת הגינה. אורן מציג את הצמח ואת מקומו במסורת צמחי ההרגעה.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/141_Jtpipw3eE21yAEgyYbKdjgyVTzBf6.jpg",
+    "addedAt": "2026-07-23T22:04:20.771Z"
+  },
+  {
+    "driveId": "1RVjVB8IdLrsqUMHPf5e6ASPtwQkcOUOR",
+    "filename": "FB_VID_5442593920428261050.mp4",
+    "id": "drive-1RVjVB8IdLrsqUMHPf5e6ASPtwQkcOUOR",
+    "title": "מה קורה לסירופ אצטרובלים בחימום?",
+    "topic": "medicinal-plants",
+    "description": "מה קורה לסירופ האצטרובלים בזמן החימום? אורן מסביר על ויטמין C ועל החומרים שבאצטרובל שיוצרים את תחושת היובש בפה.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1RVjVB8IdLrsqUMHPf5e6ASPtwQkcOUOR.jpg",
+    "addedAt": "2026-07-23T22:04:20.502Z"
+  },
+  {
+    "driveId": "1HQ7_lb_zjKpapJBlBM2pLRM89Qxl_NcQ",
+    "filename": "FB_VID_3807030005607170748.mp4",
+    "id": "drive-1HQ7_lb_zjKpapJBlBM2pLRM89Qxl_NcQ",
+    "title": "השריית פרחי קלנדולה בשמן",
+    "topic": "natural-pharmacy",
+    "description": "אורן ממלא צנצנת בפרחי קלנדולה ומדגים את תחילת הכנתו של שמן תשרית. שיחה על דחיסת הפרחים, בחירת שמן הבסיס והשימוש המסורתי בקלנדולה לעור.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1HQ7_lb_zjKpapJBlBM2pLRM89Qxl_NcQ.jpg",
+    "addedAt": "2026-07-23T22:04:19.993Z"
   },
   {
     "driveId": "1RaEaKR61kGua_M5AMFyRHOrSP44PDqN4",
@@ -299,17 +274,41 @@ window.DRIVE_VIDEOS = [
     "topic": "natural-pharmacy",
     "description": "אורן ממלא צנצנת בפרחי קלנדולה ומדגים את תחילת הכנתו של שמן תשרית. שיחה על דחיסת הפרחים, בחירת שמן הבסיס והשימוש המסורתי בקלנדולה לעור.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1RaEaKR61kGua_M5AMFyRHOrSP44PDqN4.jpg"
+    "thumbnail": "images/video-thumbnails/1RaEaKR61kGua_M5AMFyRHOrSP44PDqN4.jpg",
+    "addedAt": "2026-07-23T22:04:19.493Z"
   },
   {
-    "driveId": "1sGwybYWJWkC_cBF4qBGsUHann5PfrUy1",
-    "filename": "FB_VID_6267376888703009198.mp4",
-    "id": "drive-1sGwybYWJWkC_cBF4qBGsUHann5PfrUy1",
-    "title": "מתי מלקטים אבקני אורן?",
-    "topic": "foraging",
-    "description": "מבט על שני עצים סמוכים כדי להבין מתי התפרחות עדיין סגורות ומתי האבקה כבר התפזרה. אורן מראה את סימני התזמון לליקוט ואת ההבדל בין שלבי הפריחה.",
+    "driveId": "1ASmCWiAtmyEKnm1C5cOVx3uFFdp1ndu3",
+    "filename": "FB_VID_204362640778788798.mp4",
+    "id": "drive-1ASmCWiAtmyEKnm1C5cOVx3uFFdp1ndu3",
+    "title": "הכנת סירופ מאצטרובלים ירוקים",
+    "topic": "natural-pharmacy",
+    "description": "מליקוט האצטרובלים הירוקים ועד ההשריה בסוכר, החימום והסינון. אורן ואוהד מדגימים את כל שלבי הכנת סירופ האצטרובלים המסורתי.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1sGwybYWJWkC_cBF4qBGsUHann5PfrUy1.jpg"
+    "thumbnail": "images/video-thumbnails/1ASmCWiAtmyEKnm1C5cOVx3uFFdp1ndu3.jpg",
+    "addedAt": "2026-07-23T22:04:18.315Z"
+  },
+  {
+    "driveId": "17us-trhIwgev3weow6PVxPb0blapMuCX",
+    "filename": "FB_VID_3842241961118860652.mp4",
+    "id": "drive-17us-trhIwgev3weow6PVxPb0blapMuCX",
+    "title": "פירות האלה הארץ־ישראלית במטבח",
+    "topic": "foraging",
+    "description": "היכרות עם פירות האלה הארץ־ישראלית ועם הטעם החמצמץ־ארומטי שלהם. אורן מסביר על ייבוש הפירות, הפרדת הציפה והשימוש בה כתבלין וגם כתוספת לקפה.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/17us-trhIwgev3weow6PVxPb0blapMuCX.jpg",
+    "addedAt": "2026-07-23T22:04:18.083Z"
+  },
+  {
+    "driveId": "1ADsccMqmJ424q-NnQBTwnZ_aC4rXD_0O",
+    "filename": "FB_VID_4116162682078044682.mp4",
+    "id": "drive-1ADsccMqmJ424q-NnQBTwnZ_aC4rXD_0O",
+    "title": "סינון וסחיטת שמן קלנדולה",
+    "topic": "natural-pharmacy",
+    "description": "אחרי שלושה חודשי השריה, אורן מסנן וסוחט את פרחי הקלנדולה בעזרת בד ומכבש. זהו שלב הפקת השמן לקראת הכנת המשחה, לא מתכון המשחה המלא.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1ADsccMqmJ424q-NnQBTwnZ_aC4rXD_0O.jpg",
+    "addedAt": "2026-07-23T22:04:17.882Z"
   },
   {
     "driveId": "1xWB0Qlsdluydgb4aE00mDz8U2MdpoLJw",
@@ -319,37 +318,19 @@ window.DRIVE_VIDEOS = [
     "topic": "foraging",
     "description": "אילו אצטרובלים מתאימים להכנת סירופ? אורן משווה גדלים ושלבי התפתחות ומדגים את הרכות שהוא מחפש באצטרובל הירוק.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1xWB0Qlsdluydgb4aE00mDz8U2MdpoLJw.jpg"
+    "thumbnail": "images/video-thumbnails/1xWB0Qlsdluydgb4aE00mDz8U2MdpoLJw.jpg",
+    "addedAt": "2026-07-23T22:04:17.699Z"
   },
   {
-    "driveId": "1JFuhpcfoynZ3oAXE_Mnh9_L6utGKejS2",
-    "filename": "FB_VID_6491046688693969043.mp4",
-    "id": "drive-1JFuhpcfoynZ3oAXE_Mnh9_L6utGKejS2",
-    "title": "ריח הדודא והזהירות בשימוש בו",
-    "topic": "medicinal-plants",
-    "description": "אורן מציג את ריח העלים והפירות של הדודא ואת הקשר שלו לסיפורי פריון ופולקלור. השיחה כוללת אזהרה מפני רעילות הצמח ואינה מדריך לאכילה או לטיפול עצמי.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1JFuhpcfoynZ3oAXE_Mnh9_L6utGKejS2.jpg"
-  },
-  {
-    "driveId": "1eEfim1f2CAMbUqXKTief93Wd0pTQjzNz",
-    "filename": "FB_VID_7650922648850909797.mp4",
-    "id": "drive-1eEfim1f2CAMbUqXKTief93Wd0pTQjzNz",
-    "title": "פירות הדודא במקרא ובמסורת",
-    "topic": "medicinal-plants",
-    "description": "מפגש עם פירות הדודא בשלבי הבשלה שונים ועם הסיפורים שנקשרו אליהם במקרא ובמסורת. הסרטון עוסק גם ברעילות הצמח ובצורך בזהירות, ואינו המלצה לאכילה או לשימוש עצמי.",
-    "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1eEfim1f2CAMbUqXKTief93Wd0pTQjzNz.jpg"
-  },
-  {
-    "driveId": "1KdgV1gJvLPr_2NkGVj9jJedlYZu0ItP-",
-    "filename": "FB_VID_8306140795777348546.mp4",
-    "id": "drive-1KdgV1gJvLPr_2NkGVj9jJedlYZu0ItP-",
-    "title": "השערות הצורבות של הסרפד",
+    "driveId": "103CVBIgXGIpCzhp-W10f4nNe52iDwMMp",
+    "filename": "FB_VID_1900751576962629621.mp4",
+    "id": "drive-103CVBIgXGIpCzhp-W10f4nNe52iDwMMp",
+    "title": "קליעה לסל עם אצטרובל",
     "topic": "foraging",
-    "description": "מבט מקרוב בשערות הצורבות של הסרפד ובהבדלים בצפיפותן לאורך הצמח. אורן מדגים כיצד הוא ניגש לקטיף ולהכנת העלים בשטח.",
+    "description": "רגע קליל בין עצי האורן: אורן מנסה לקלוע אצטרובל ירוק לסלסלת הליקוט. סרטון קצר של ״כדורסל אצטרובל״ מהיער.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1KdgV1gJvLPr_2NkGVj9jJedlYZu0ItP-.jpg"
+    "thumbnail": "images/video-thumbnails/103CVBIgXGIpCzhp-W10f4nNe52iDwMMp.jpg",
+    "addedAt": "2026-07-23T22:04:17.560Z"
   },
   {
     "driveId": "1BMFqKfwcBSnttuccKqdmn04qTpn2QI8U",
@@ -359,7 +340,206 @@ window.DRIVE_VIDEOS = [
     "topic": "medicinal-plants",
     "description": "מהי חלימה צלולה, ואיך נקשרה לחסת המצפן במסורת ההרבליסטית? אורן משוחח על מודעות בזמן החלום ועל השימוש המסורתי בצמח בהקשר הזה.",
     "youtubeId": "",
-    "thumbnail": "images/video-thumbnails/1BMFqKfwcBSnttuccKqdmn04qTpn2QI8U.jpg"
+    "thumbnail": "images/video-thumbnails/1BMFqKfwcBSnttuccKqdmn04qTpn2QI8U.jpg",
+    "addedAt": "2026-07-23T22:04:17.163Z"
+  },
+  {
+    "driveId": "1YRU0Gv2SqAj0YK0KUgJcIrGUkMOIv5B9",
+    "filename": "FB_VID_3406757652081585620.mp4",
+    "id": "drive-1YRU0Gv2SqAj0YK0KUgJcIrGUkMOIv5B9",
+    "title": "ניסיון בהכנת ריבת דודאים",
+    "topic": "natural-pharmacy",
+    "description": "צמח רעיל: הסרטון מתעד ניסיון של אורן ואוהד בהכנת ריבת דודאים ואת האזהרות שנלוות אליו. זהו תיעוד בלבד, לא מתכון לביצוע ביתי.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1YRU0Gv2SqAj0YK0KUgJcIrGUkMOIv5B9.jpg",
+    "addedAt": "2026-07-23T22:04:16.841Z"
+  },
+  {
+    "driveId": "1fGa_74qmgiSyAYgB4GXMr9OHTDfGiFPI",
+    "filename": "FB_VID_3157563387226360112.mp4",
+    "id": "drive-1fGa_74qmgiSyAYgB4GXMr9OHTDfGiFPI",
+    "title": "אגדות על סמבוק שחור",
+    "topic": "medicinal-plants",
+    "description": "מי גרה, לפי האגדה, בין גזעי הסמבוק? פרץ מעל־עלים מספר על המכשפה שבשיח ועל הקשר בין סיפורי אזהרה לסיפורי ריפוי בפולקלור האירופי.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1fGa_74qmgiSyAYgB4GXMr9OHTDfGiFPI.jpg",
+    "addedAt": "2026-07-23T22:04:16.688Z"
+  },
+  {
+    "driveId": "1rV1Rn6Efeo6hpbOBpdTlGqZYgqZWf3Ee",
+    "filename": "FB_VID_5449192576359269408.mp4",
+    "id": "drive-1rV1Rn6Efeo6hpbOBpdTlGqZYgqZWf3Ee",
+    "title": "פירות הדודא במקרא ובמסורת",
+    "topic": "medicinal-plants",
+    "description": "מפגש עם פירות הדודא בשלבי הבשלה שונים ועם הסיפורים שנקשרו אליהם במקרא ובמסורת. הסרטון עוסק גם ברעילות הצמח ובצורך בזהירות, ואינו המלצה לאכילה או לשימוש עצמי.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1rV1Rn6Efeo6hpbOBpdTlGqZYgqZWf3Ee.jpg",
+    "addedAt": "2026-07-23T22:04:16.183Z"
+  },
+  {
+    "driveId": "1ZoyW0of9Gg9vdKOslUmtctEXyDdcl-1K",
+    "filename": "FB_VID_438892053771131749.mp4",
+    "id": "drive-1ZoyW0of9Gg9vdKOslUmtctEXyDdcl-1K",
+    "title": "פרחי העוזרר ופירותיו",
+    "topic": "medicinal-plants",
+    "description": "אורן מציג את פריחת העוזרר ואת פירותיו, ומשוחח על הקשר של הצמח ללב במסורת ההרבליסטית. מה ההבדל בין שימוש בפרחים לשימוש בפירות?",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1ZoyW0of9Gg9vdKOslUmtctEXyDdcl-1K.jpg",
+    "addedAt": "2026-07-23T22:04:16.049Z"
+  },
+  {
+    "driveId": "1SipwpvGyzdTMnnIr0MIKctueNHh6WJcg",
+    "filename": "FB_VID_3084447315219390577.mp4",
+    "id": "drive-1SipwpvGyzdTMnnIr0MIKctueNHh6WJcg",
+    "title": "איסוף ענפי עוזרר בזמן הפריחה",
+    "topic": "foraging",
+    "description": "מבט מקרוב בענף העוזרר כדי להבדיל בין הצמיחה הישנה לצימוח הירוק של השנה. אורן מראה איזה חלק מקצות הענפים נאסף יחד עם הפרחים והעלים.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1SipwpvGyzdTMnnIr0MIKctueNHh6WJcg.jpg",
+    "addedAt": "2026-07-23T22:04:15.786Z"
+  },
+  {
+    "driveId": "18yn4LHsmWP4Z2Thye-Drr867QHFXkm9G",
+    "filename": "FB_VID_4622536905215348274.mp4",
+    "id": "drive-18yn4LHsmWP4Z2Thye-Drr867QHFXkm9G",
+    "title": "מתי מלקטים אבקני אורן?",
+    "topic": "foraging",
+    "description": "מבט על שני עצים סמוכים כדי להבין מתי התפרחות עדיין סגורות ומתי האבקה כבר התפזרה. אורן מראה את סימני התזמון לליקוט ואת ההבדל בין שלבי הפריחה.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/18yn4LHsmWP4Z2Thye-Drr867QHFXkm9G.jpg",
+    "addedAt": "2026-07-23T22:04:15.507Z"
+  },
+  {
+    "driveId": "1sGwybYWJWkC_cBF4qBGsUHann5PfrUy1",
+    "filename": "FB_VID_6267376888703009198.mp4",
+    "id": "drive-1sGwybYWJWkC_cBF4qBGsUHann5PfrUy1",
+    "title": "מתי מלקטים אבקני אורן?",
+    "topic": "foraging",
+    "description": "מבט על שני עצים סמוכים כדי להבין מתי התפרחות עדיין סגורות ומתי האבקה כבר התפזרה. אורן מראה את סימני התזמון לליקוט ואת ההבדל בין שלבי הפריחה.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1sGwybYWJWkC_cBF4qBGsUHann5PfrUy1.jpg",
+    "addedAt": "2026-07-23T22:04:15.207Z"
+  },
+  {
+    "driveId": "164VxlWlOi3G8z7KN6j5T5D9G8qrn9Qj4",
+    "filename": "FB_VID_4488731526154834500.mp4",
+    "id": "drive-164VxlWlOi3G8z7KN6j5T5D9G8qrn9Qj4",
+    "title": "איסוף אבקנים מאורן קנרי וקפריסאי",
+    "topic": "foraging",
+    "description": "מה ההבדל בין התפרחות הזכריות של אורן קנרי ואורן קפריסאי? השוואה במטבח של גודל התפרחות, כמות האבקה ואופן האיסוף.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/164VxlWlOi3G8z7KN6j5T5D9G8qrn9Qj4.jpg",
+    "addedAt": "2026-07-23T22:04:14.867Z"
+  },
+  {
+    "driveId": "1eEfim1f2CAMbUqXKTief93Wd0pTQjzNz",
+    "filename": "FB_VID_7650922648850909797.mp4",
+    "id": "drive-1eEfim1f2CAMbUqXKTief93Wd0pTQjzNz",
+    "title": "פירות הדודא במקרא ובמסורת",
+    "topic": "medicinal-plants",
+    "description": "מפגש עם פירות הדודא בשלבי הבשלה שונים ועם הסיפורים שנקשרו אליהם במקרא ובמסורת. הסרטון עוסק גם ברעילות הצמח ובצורך בזהירות, ואינו המלצה לאכילה או לשימוש עצמי.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1eEfim1f2CAMbUqXKTief93Wd0pTQjzNz.jpg",
+    "addedAt": "2026-07-23T22:04:14.115Z"
+  },
+  {
+    "driveId": "1-fffGWPFvgUv0uuZjeRhjLEStbr7_Yfm",
+    "filename": "FB_VID_2877820678723480787.mp4",
+    "id": "drive-1-fffGWPFvgUv0uuZjeRhjLEStbr7_Yfm",
+    "title": "חליטת פרחי עוזרר",
+    "topic": "natural-pharmacy",
+    "description": "פרחים לבנים, חליטה אדומה: אורן מציג את שינוי הצבע בכוס. הדגמה של הכנת חליטה מקצות הענפים הצעירים, הפרחים והעלים.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1-fffGWPFvgUv0uuZjeRhjLEStbr7_Yfm.jpg",
+    "addedAt": "2026-07-23T22:04:13.796Z"
+  },
+  {
+    "driveId": "1WsOS_CIugBGonTbzb6k5gb3Vp3D_3upZ",
+    "filename": "FB_VID_5693670212853241835.mp4",
+    "id": "drive-1WsOS_CIugBGonTbzb6k5gb3Vp3D_3upZ",
+    "title": "סיור במרכז צמחי המרפא על־עלים",
+    "topic": "medicinal-plants",
+    "description": "ביקור במרכז על־עלים שבציפורי, בין צמחי מרפא, פטריות, שרפים ותבלינים. אורן ואוהד עוברים בין המדפים ומשוחחים על איכות חומרי הגלם ועל תהליך הייבוש.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1WsOS_CIugBGonTbzb6k5gb3Vp3D_3upZ.jpg",
+    "addedAt": "2026-07-23T22:04:13.384Z"
+  },
+  {
+    "driveId": "1Nh9oh1plujJLRHCvY1mrrzd6cXtJq9Yj",
+    "filename": "FB_VID_4604225403048122256.mp4",
+    "id": "drive-1Nh9oh1plujJLRHCvY1mrrzd6cXtJq9Yj",
+    "title": "הריח והמרירות של הגעדה",
+    "topic": "medicinal-plants",
+    "description": "אורן מציג את הגעדה בשטח ומתבונן בעלים, בריח הארומטי ובמרירות האופיינית לה. היכרות עם צמח מקומי ועם מקומו במסורת ההרבליסטית.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1Nh9oh1plujJLRHCvY1mrrzd6cXtJq9Yj.jpg",
+    "addedAt": "2026-07-23T22:04:13.187Z"
+  },
+  {
+    "driveId": "1KdgV1gJvLPr_2NkGVj9jJedlYZu0ItP-",
+    "filename": "FB_VID_8306140795777348546.mp4",
+    "id": "drive-1KdgV1gJvLPr_2NkGVj9jJedlYZu0ItP-",
+    "title": "השערות הצורבות של הסרפד",
+    "topic": "foraging",
+    "description": "מבט מקרוב בשערות הצורבות של הסרפד ובהבדלים בצפיפותן לאורך הצמח. אורן מדגים כיצד הוא ניגש לקטיף ולהכנת העלים בשטח.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1KdgV1gJvLPr_2NkGVj9jJedlYZu0ItP-.jpg",
+    "addedAt": "2026-07-23T22:04:12.787Z"
+  },
+  {
+    "driveId": "1JFuhpcfoynZ3oAXE_Mnh9_L6utGKejS2",
+    "filename": "FB_VID_6491046688693969043.mp4",
+    "id": "drive-1JFuhpcfoynZ3oAXE_Mnh9_L6utGKejS2",
+    "title": "ריח הדודא והזהירות בשימוש בו",
+    "topic": "medicinal-plants",
+    "description": "אורן מציג את ריח העלים והפירות של הדודא ואת הקשר שלו לסיפורי פריון ופולקלור. השיחה כוללת אזהרה מפני רעילות הצמח ואינה מדריך לאכילה או לטיפול עצמי.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1JFuhpcfoynZ3oAXE_Mnh9_L6utGKejS2.jpg",
+    "addedAt": "2026-07-23T22:04:12.437Z"
+  },
+  {
+    "driveId": "1TRLxzI3YSJT_AFy_p70I9bNwQcqOyXnG",
+    "filename": "FB_VID_6235267393066228844.mp4",
+    "id": "drive-1TRLxzI3YSJT_AFy_p70I9bNwQcqOyXnG",
+    "title": "זיהוי מרווה משולשת והכנת חליטה",
+    "topic": "medicinal-plants",
+    "description": "למה קוראים לה מרווה משולשת? אורן מציג את מבנה העלה, משווה למרווה הרפואית ומשוחח על חליטה ועל שימושים מסורתיים בצמח.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1TRLxzI3YSJT_AFy_p70I9bNwQcqOyXnG.jpg",
+    "addedAt": "2026-07-23T22:04:11.483Z"
+  },
+  {
+    "driveId": "1YMmkAjXDad1N_5wRS9H6CN3E6LQFaEl9",
+    "filename": "FB_VID_4703520199229529271.mp4",
+    "id": "drive-1YMmkAjXDad1N_5wRS9H6CN3E6LQFaEl9",
+    "title": "ההבדלים בין עלי הגדילן והברקן",
+    "topic": "foraging",
+    "description": "השוואה מקרוב בין דגמי הלבן על העלים של הגדילן והברקן. אורן מצביע על הקשר בין סימני העלה לעורקים כדי להמחיש את ההבדל ביניהם.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1YMmkAjXDad1N_5wRS9H6CN3E6LQFaEl9.jpg",
+    "addedAt": "2026-07-23T22:04:11.328Z"
+  },
+  {
+    "driveId": "1zXTl-Tn-u19NCPMvKzLER5wVuMoxTXBe",
+    "filename": "FB_VID_1903970555385468844.mp4",
+    "id": "drive-1zXTl-Tn-u19NCPMvKzLER5wVuMoxTXBe",
+    "title": "מתחילים להבחין בין גדילן לברקן",
+    "topic": "foraging",
+    "description": "שני קוצים דומים צומחים זה לצד זה, אבל איך מתחילים להבחין ביניהם? היכרות ראשונה עם הגדילן והברקן לפני מבט מקרוב בסימני העלים.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1zXTl-Tn-u19NCPMvKzLER5wVuMoxTXBe.jpg",
+    "addedAt": "2026-07-23T22:04:11.131Z"
+  },
+  {
+    "driveId": "1UWgy4yOePtLnsRb7jat1vYMdIVX8iyeA",
+    "filename": "FB_VID_505362010297730097.mp4",
+    "id": "drive-1UWgy4yOePtLnsRb7jat1vYMdIVX8iyeA",
+    "title": "הליבה האכילה של הגדילן",
+    "topic": "foraging",
+    "description": "מבט בתפרחת הצעירה של הגדילן ובהתפתחות הזרעים. אורן מדגים את קילוף הסיבים וחושף את הליבה שטעמה מזכיר ארטישוק.",
+    "youtubeId": "",
+    "thumbnail": "images/video-thumbnails/1UWgy4yOePtLnsRb7jat1vYMdIVX8iyeA.jpg",
+    "addedAt": "2026-07-23T22:04:10.886Z"
   },
   {
     "driveId": "16CO9g53RcAogPLUGk8od1kaDsz2oliJB",

@@ -694,6 +694,7 @@ if (reelsGrid instanceof HTMLElement) {
     "medicinal-plants": "צמחי מרפא",
     foraging: "ליקוט",
     "natural-pharmacy": "רוקחות ביתית",
+    growing: "גידול צמחים",
   };
 
   const reelItems = [
@@ -782,6 +783,9 @@ if (reelsGrid instanceof HTMLElement) {
       linkLabel: youtubeId ? "לצפייה ב־YouTube" : "לצפייה ב־Google Drive",
     });
   });
+
+  // Drive upload times determine recency; undated legacy entries stay in stable order.
+  reelItems.sort((a, b) => (Date.parse(b.addedAt) || 0) - (Date.parse(a.addedAt) || 0));
 
   let activeFilter = "all";
   let visibleCount = 12;

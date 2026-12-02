@@ -695,6 +695,7 @@ if (reelsGrid instanceof HTMLElement) {
     "medicinal-plants": "Medicinal plants",
     foraging: "Foraging",
     "natural-pharmacy": "Herbal preparations",
+    growing: "Growing plants",
   };
 
   const reelItems = [
@@ -783,6 +784,9 @@ if (reelsGrid instanceof HTMLElement) {
       linkLabel: youtubeId ? "Watch on YouTube" : "Watch on Google Drive",
     });
   });
+
+  // Drive upload times determine recency; undated legacy entries stay in stable order.
+  reelItems.sort((a, b) => (Date.parse(b.addedAt) || 0) - (Date.parse(a.addedAt) || 0));
 
   let activeFilter = "all";
   let visibleCount = 12;
