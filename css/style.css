@@ -1532,7 +1532,7 @@ html[lang="he"] .language-switch { font-family: "Bellefair", Georgia, serif; }
 .preparation-image {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 1 / 1.1;
   background-image:
     linear-gradient(rgba(41, 53, 31, 0.06), rgba(239, 229, 210, 0.08)),
     var(--prep-image);
@@ -1549,7 +1549,7 @@ html[lang="he"] .language-switch { font-family: "Bellefair", Georgia, serif; }
 .prep-warming-oil { --prep-image: url("../images/products/main/cinnamon.jpg"); }
 .prep-warming-oil .preparation-image { filter: saturate(1.15); }
 .prep-ears { --prep-image: url("../images/products/main/rue.jpg"); }
-.prep-hormonal { --prep-image: url("../images/products/main/chaste-tree.jpg"); }
+.prep-hormonal { --prep-image: url("../images/products/main/chaste-tree.jpg"); --prep-bottle-image: url("../images/products/hover/hormonal-balance-extract-outdoors.jpeg"); --prep-bottle-position: center 65%; }
 
 .preparation-image::before {
   content: "";
@@ -1632,6 +1632,8 @@ html[lang="he"] .language-switch { font-family: "Bellefair", Georgia, serif; }
 
 .prep-cycle {
   --prep-image: url("../images/products/main/rosemary.jpg");
+  --prep-bottle-image: url("../images/products/hover/menstrual-massage-oil-outdoors.jpeg");
+  --prep-bottle-position: center 60%;
 }
 
 .prep-hydrosol {
@@ -1643,15 +1645,22 @@ html[lang="he"] .language-switch { font-family: "Bellefair", Georgia, serif; }
 
 .prep-repellent {
   --prep-image: url("../images/products/main/scented-geranium.png");
+  --prep-bottle-image: url("../images/products/hover/insect-repellent-outdoors.jpeg");
+  --prep-bottle-position: center 62%;
 }
 
 .prep-hawthorn {
   --prep-image: url("../images/products/main/hawthorn.jpeg");
   --prep-position: 38% center;
   --prep-size: auto 112%;
-  --prep-bottle-image: url("../images/products/hover/facial-hydrosol-bottle-display.jpg");
-  --prep-bottle-position: 0% 50%;
-  --prep-bottle-size: 185.5% auto;
+  --prep-bottle-image: url("../images/products/hover/hawthorn-extract-outdoors.jpeg");
+  --prep-bottle-position: center 57%;
+  --prep-bottle-size: cover;
+}
+
+.prep-hawthorn .preparation-image::before {
+  inset: -18%;
+  rotate: 20deg;
 }
 
 .prep-roots {
