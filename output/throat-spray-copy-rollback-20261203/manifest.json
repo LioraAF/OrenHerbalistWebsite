@@ -1,0 +1,17 @@
+{
+  "purpose": "Undo the throat-spray wording change while preserving the existing December 3 product-page edits.",
+  "files": {
+    "products.html": {
+      "before_sha256": "59fcb5c991aa83096094576ea1b1b0d39ba1b38cdfc98503b8b170081bef836c",
+      "after_sha256": "162b8533fac07019c9a1cd9ea2d850e5520219ebed2faa81856ebbcb5c88319c"
+    },
+    "translations/en.json": {
+      "before_sha256": "ff2c838dbd78195e95e87ed7cbcb364f756af676d8975a8964e56ea10cd1257c",
+      "after_sha256": "e9834e35292918882b056650879f7d9840e1c4252873da4d0ad2f6cc1b7701ea"
+    },
+    "en/products.html": {
+      "before_sha256": "f3a09b170f88dc0fb1f078576580487343f535dbb9c12d0c5a408b93994067f6",
+      "after_sha256": "44295e8e57be1063cf2a8411bfc233a63c9fe7f9a898f5cedd9fea948ac3f269"
+    }
+  }
+}
