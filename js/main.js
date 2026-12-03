@@ -1030,7 +1030,7 @@ document.querySelectorAll('.product-roller').forEach((roller) => {
 const giftPhoto = document.querySelector('.gift-image');
 if (giftPhoto) {
   const giftPhotos = galleryImages("gifts");
-  let giftPhotoIndex = 0;
+  let giftPhotoIndex = Math.max(0, giftPhotos.findIndex((photo) => photo.endsWith('/herbal-gift-box-overhead-1951.jpg')));
   let giftSliding = false;
   const showGiftPhoto = () => {
     giftPhoto.dataset.photo = giftPhotos[giftPhotoIndex]?.split("/").pop() || "";
