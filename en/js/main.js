@@ -23,8 +23,8 @@ fitEnglishBrandName();
 window.addEventListener('resize', fitEnglishBrandName);
 document.fonts.ready.then(fitEnglishBrandName);
 
-// Start the scrollbar beneath the header on English pages and the Hebrew video page.
-if (document.documentElement.lang === 'en' || document.body.classList.contains('videos-page')) {
+// Keep the shared English scrollbar aligned beneath the header.
+if (document.documentElement.lang === 'en') {
   const header = document.querySelector('.site-header');
   if (header) {
     const syncHeaderHeight = () => document.documentElement.style.setProperty(
@@ -1031,7 +1031,7 @@ document.querySelectorAll('.product-roller').forEach((roller) => {
 const giftPhoto = document.querySelector('.gift-image');
 if (giftPhoto) {
   const giftPhotos = galleryImages("gifts");
-  let giftPhotoIndex = 0;
+  let giftPhotoIndex = Math.max(0, giftPhotos.findIndex((photo) => photo.endsWith('/herbal-gift-box-overhead-1951.jpg')));
   let giftSliding = false;
   const showGiftPhoto = () => {
     giftPhoto.dataset.photo = giftPhotos[giftPhotoIndex]?.split("/").pop() || "";

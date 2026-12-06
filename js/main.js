@@ -22,8 +22,8 @@ fitEnglishBrandName();
 window.addEventListener('resize', fitEnglishBrandName);
 document.fonts.ready.then(fitEnglishBrandName);
 
-// Start the scrollbar beneath the header on English pages and the Hebrew video page.
-if (document.documentElement.lang === 'en' || document.body.classList.contains('videos-page')) {
+// Keep the shared English scrollbar aligned beneath the header.
+if (document.documentElement.lang === 'en') {
   const header = document.querySelector('.site-header');
   if (header) {
     const syncHeaderHeight = () => document.documentElement.style.setProperty(

@@ -15,19 +15,6 @@
   html[lang="he"]:has(.videos-page) .reel-card-copy { min-height: 0; }
 }
 
-/* Keep the page's scroll indicator below the sticky header. */
-html[lang="he"]:has(.videos-page)::-webkit-scrollbar { width: 12px; }
-html[lang="he"]:has(.videos-page)::-webkit-scrollbar-track {
-  margin-top: var(--site-header-height, 88px);
-  background: transparent;
-}
-html[lang="he"]:has(.videos-page)::-webkit-scrollbar-thumb {
-  background: #a6a39b;
-  border: 3px solid transparent;
-  border-radius: 8px;
-  background-clip: padding-box;
-}
-
 /* Curved olive stems continue between mobile cards; eight variations avoid a stamp effect. */
 @media (max-width: 600px) {
   html[lang="he"]:has(.videos-page) .reel-library-card {
